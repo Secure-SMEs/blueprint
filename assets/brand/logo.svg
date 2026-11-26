@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#0F2E35"/>
+  <!-- shield -->
+  <path d="M150 42 L234 70 L234 148 C234 204 197 238 150 260 C103 238 66 204 66 148 L66 70 Z" fill="#F4F1EA"/>
+  <!-- awning stripes -->
+  <g>
+    <rect x="96" y="92" width="18" height="22" fill="#F2B33D"/>
+    <rect x="114" y="92" width="18" height="22" fill="#0F2E35"/>
+    <rect x="132" y="92" width="18" height="22" fill="#F2B33D"/>
+    <rect x="150" y="92" width="18" height="22" fill="#0F2E35"/>
+    <rect x="168" y="92" width="18" height="22" fill="#F2B33D"/>
+    <rect x="186" y="92" width="18" height="22" fill="#0F2E35"/>
+    <path d="M96 113 a9 9 0 0 0 18 0 Z" fill="#F2B33D"/>
+    <path d="M114 113 a9 9 0 0 0 18 0 Z" fill="#0F2E35"/>
+    <path d="M132 113 a9 9 0 0 0 18 0 Z" fill="#F2B33D"/>
+    <path d="M150 113 a9 9 0 0 0 18 0 Z" fill="#0F2E35"/>
+    <path d="M168 113 a9 9 0 0 0 18 0 Z" fill="#F2B33D"/>
+    <path d="M186 113 a9 9 0 0 0 18 0 Z" fill="#0F2E35"/>
+    <rect x="92" y="86" width="116" height="7" rx="3.5" fill="#0F2E35"/>
+  </g>
+  <!-- windows -->
+  <rect x="104" y="138" width="22" height="26" rx="3" fill="#0F2E35"/>
+  <rect x="174" y="138" width="22" height="26" rx="3" fill="#0F2E35"/>
+  <!-- door with keyhole -->
+  <rect x="132" y="134" width="36" height="66" rx="5" fill="#0F2E35"/>
+  <circle cx="150" cy="158" r="7" fill="#F2B33D"/>
+  <path d="M146 162 L154 162 L157 180 L143 180 Z" fill="#F2B33D"/>
+  <!-- baseline -->
+  <rect x="96" y="199" width="108" height="6" rx="3" fill="#0F2E35"/>
+</svg>

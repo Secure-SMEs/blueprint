@@ -1,0 +1,39 @@
+# Known-good versions for the next release.
+# Re-verify every entry before tagging a release (see TRACKER P0-15).
+# checked: date the version was last confirmed on the project's own release page.
+
+release: unreleased
+
+tier1:
+  wazuh:
+    version: "4.14.10"
+    checked: 2026-11-25
+    note: "Stay on 4.14.x. Wazuh 5.0 is a release candidate and cannot be upgraded in place from 4.x; it is evaluated separately (TRACKER P5-05)."
+  meshcentral:
+    version: null
+    checked: null
+  opnsense:
+    version: "26.7.x"
+    checked: 2026-11-25
+    note: "Optional appliance."
+
+tier2:
+  dfir_iris:
+    version: "2.4.29"
+    checked: 2026-11-25
+    note: "v3 is in beta. Re-assess once Wazuh 5.0 case management is generally available."
+  velociraptor:
+    version: null
+    checked: null
+
+posture_checks:
+  scubagear:
+    version: "2.0"
+    checked: 2026-11-25
+  scubagoggles:
+    version: "1.1.0"
+    checked: 2026-11-25
+  maester:
+    version: "2.3.0"
+    checked: 2026-11-25
+    note: "3.0 preview has breaking changes and needs PowerShell 7.4+."

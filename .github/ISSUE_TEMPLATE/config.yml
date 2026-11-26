@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem in this repo
+    url: https://github.com/secure-smes/blueprint/security/advisories/new
+    about: Please report privately, not in a public issue.

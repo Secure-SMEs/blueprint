@@ -1,0 +1,18 @@
+# Single source of truth: component or procedure -> controls -> law.
+# Field meanings: mapping/README.md. Validated by mapping/schema.json (TRACKER P0-08).
+# Only reviewed entries are used to generate docs/control-map/.
+
+version: 1
+
+entries:
+  - id: t0-action1-patching
+    tier: 0
+    component: Action1 Free
+    profiles: [A, B, C]
+    cis: ["7.3", "7.4"]        # automated OS and application patch management
+    nist_csf: ["PR.PS-02"]
+    ndpa_gaid: []              # to be filled from the official NDPC text (TRACKER P0-11)
+    data_location: vendor cloud (US)
+    verify: Action1 patch compliance report shows no endpoint missing critical updates older than 14 days
+    status: core
+    reviewed: null             # set when peer review is complete (TRACKER P0-12)

@@ -1,0 +1,9 @@
+Secure SMEs Blueprint
+Copyright 2026 Oluwatosin Ogunjimi and Secure SMEs contributors
+
+Code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+Documentation is licensed under Creative Commons Attribution-ShareAlike 4.0 International (see LICENSE-docs).
+Detection rules in detections/ are licensed under the Detection Rule License 1.1 (see detections/LICENSE.Detection.Rules.md).
+
+This project references third-party software (including Wazuh, DFIR-IRIS, Velociraptor, Headwind MDM, Action1,
+CISA ScubaGear and ScubaGoggles, and Maester). It does not redistribute them. Each remains under its own licence.
